@@ -1,0 +1,23 @@
+﻿,Поле,Смысл и единицы
+0,CLIENTNUM,"ID клиента; ключ, не числовой признак"
+1,Attrition_Flag,Existing Customer — остался; Attrited Customer — ушёл
+2,Customer_Age,"Возраст, лет"
+3,Gender,"Пол, F / M"
+4,Dependent_count,Число иждивенцев
+5,Education_Level,Образование; Unknown — неизвестно
+6,Marital_Status,Семейное положение; Unknown — неизвестно
+7,Income_Category,Категория дохода из источника; Unknown — неизвестно
+8,Card_Category,Тип карты; Staff требует отдельного аудита
+9,Months_on_book,"Срок отношений с банком, месяцев"
+10,Total_Relationship_Count,Число продуктов банка
+11,Months_Inactive_12_mon,Месяцев без активности за 12 месяцев
+12,Contacts_Count_12_mon,Число контактов с банком за 12 месяцев
+13,Credit_Limit,"Кредитный лимит, д.е."
+14,Total_Revolving_Bal,"Переходящая задолженность, д.е."
+15,Avg_Open_To_Buy,"Средний доступный остаток лимита, д.е."
+16,Total_Amt_Chng_Q4_Q1,Отношение суммы транзакций Q4 / Q1; <1 — снижение
+17,Total_Trans_Amt,"Сумма транзакций за 12 месяцев, д.е."
+18,Total_Trans_Ct,Число транзакций за 12 месяцев
+19,Total_Ct_Chng_Q4_Q1,Отношение числа транзакций Q4 / Q1; <1 — снижение
+20,Avg_Utilization_Ratio,"Доля использованного кредитного лимита, от 0 до 1"
+21,Naive_Bayes_Classifier_…_1 и …_2,Два выхода чужого классификатора; исключаем из анализа
