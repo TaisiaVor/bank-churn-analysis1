@@ -1,0 +1,15 @@
+Проверка проекта BankChurners
+Дата: 2026-12-11T07:20:11+05:00
+
+Полный запуск ноутбука на чистом ядре: пройден.
+Кодовых ячеек: 15; сохранённых рисунков: 4.
+Версии Python и основных библиотек: artifacts/key_results.json.
+Проверка совместимости 57 пакетов (uv pip check): пройдена.
+Визуально проверены четыре рисунка PNG.
+Результат независимой проверки стандартной библиотекой:
+PASS: independent CSV/Decimal/statistics verification.
+Clients: 10127; churned: 1627; churned turnover: 5035607.
+Fixed limits: 303; Staff matches: 45; active candidates: 571.
+PASS: notebook execution counters, four embedded charts and offline HTML report.
+
+Не выполнено автоматически: публикация GitHub, запись скринкаста, отправка в форму и личная защита.

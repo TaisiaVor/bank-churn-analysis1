@@ -1,0 +1,24 @@
+{
+  "source_sha256": "cdec62208c139031a4e2a2d8d7b2b3b253654734775dd9ad2a88820b692e6ebc",
+  "raw_rows": 10172,
+  "regular_clients": 10127,
+  "staff_quarantined": 45,
+  "credit_limits_fixed": 303,
+  "exact_scale_cases": 286,
+  "rounded_scale_cases": 17,
+  "churned_clients": 1627,
+  "churn_rate": 0.1606596227905599,
+  "total_turnover": 44600182,
+  "churned_turnover": 5035607,
+  "campaign_historical_clients": 1318,
+  "campaign_historical_churned": 747,
+  "campaign_historical_churn_rate": 0.5667678300455236,
+  "campaign_active_clients": 571,
+  "campaign_active_turnover": 970817,
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  }
+}
