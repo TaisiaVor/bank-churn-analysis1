@@ -7801,18 +7801,18 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="%D0%9E%D1%82%D1%82%D0%BE%D0%BA-%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D1%80%D1%82:-%D0%BE%D1%82-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F">Отток держателей кредитных карт: от данных к кампании удержания<a class="anchor-link" href="#%D0%9E%D1%82%D1%82%D0%BE%D0%BA-%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D1%80%D1%82:-%D0%BE%D1%82-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F">¶</a></h1><p><strong>Индивидуальный аналитический проект · «Анализ данных на Python» · 11 декабря 2026</strong></p>
-<p><strong>Роль:</strong> аналитик банка. <strong>Решение:</strong> какие группы проверить и кого пригласить в пилот удержания.</p>
-<p>Здесь последовательно разобраны все три обязательных вопроса из <code>data/README_source.md</code>:</p>
+<h1 id="%D0%9E%D1%82%D1%82%D0%BE%D0%BA-%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D1%80%D1%82:-%D0%BA%D1%82%D0%BE-%D1%83%D1%85%D0%BE%D0%B4%D0%B8%D1%82-%D0%B8-%D0%BA%D0%BE%D0%B3%D0%BE-%D1%81%D1%82%D0%BE%D0%B8%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%82%D1%8C">Отток держателей кредитных карт: кто уходит и кого стоит удерживать<a class="anchor-link" href="#%D0%9E%D1%82%D1%82%D0%BE%D0%BA-%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%B9-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D1%85-%D0%BA%D0%B0%D1%80%D1%82:-%D0%BA%D1%82%D0%BE-%D1%83%D1%85%D0%BE%D0%B4%D0%B8%D1%82-%D0%B8-%D0%BA%D0%BE%D0%B3%D0%BE-%D1%81%D1%82%D0%BE%D0%B8%D1%82-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%82%D1%8C">¶</a></h1><p><strong>Индивидуальный проект · «Анализ данных на Python» · 11 декабря 2026</strong></p>
+<p>Банк планирует кампанию удержания и хочет понять, с каких клиентов начать.
+В этой работе я сравниваю ушедших и оставшихся клиентов, ищу группы с высокой долей ухода
+и предлагаю простой способ выбрать участников первой кампании.</p>
+<p>Анализ отвечает на три обязательных вопроса из <code>data/README_source.md</code>:</p>
 <ol>
-<li>Найдите сегменты с высоким оттоком и оцените потерянный оборот.</li>
-<li>Опишите, чем поведение ушедших клиентов отличалось от оставшихся.</li>
-<li>Предложите, на кого направить удерживающую кампанию.</li>
+<li>В каких сегментах выше отток и какой оборот связан с ушедшими клиентами?</li>
+<li>Чем поведение ушедших отличалось от поведения оставшихся?</li>
+<li>Кому стоит предложить участие в кампании удержания?</li>
 </ol>
-<p>Порядок чтения: постановка → знакомство с данными → аудит и очистка → три вопроса →
-проверка устойчивости → рекомендации и ограничения → декларация ИИ.
-Ноутбук самодостаточен: код анализа находится в нём, исходный CSV входит в проект.
-Краткие ответы появятся ниже после выполнения расчётов.</p>
+<p>Сначала проверю качество выгрузки, затем перейду к расчётам и выводам.
+Код, таблицы, графики и пояснения собраны в одном ноутбуке; исходный CSV лежит в папке <code>data</code>.</p>
 </div>
 </div>
 </div>
@@ -7822,20 +7822,22 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F">1. Постановка и определения<a class="anchor-link" href="#1.-%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F">¶</a></h2><p>Единица наблюдения — <strong>клиент с кредитной картой</strong>, ключ — <code>CLIENTNUM</code>.
-Одна CSV-таблица; объединения с другими источниками не нужны.
-Это срез с агрегатами за последние 12 месяцев и отметкой ухода. Календарные даты начала,
-конца периода и ухода не указаны. Нельзя строить календарный тренд или утверждать, что отток растёт.</p>
-<p><strong>Доля оттока</strong> = число ушедших / число клиентов в рассматриваемой группе.
-<code>is_churned</code> принимает 1 для ушедшего и 0 для оставшегося; среднее этой колонки равно доле.
-В знаменателе всегда клиенты своей группы, а не вся база.</p>
-<p><strong>Потерянный оборот (доступный приближённый показатель)</strong> = сумма <code>Total_Trans_Amt</code>
-у клиентов с отметкой ухода. Это наблюдаемый оборот за 12 месяцев, связанный с ушедшими,
-а не измеренный будущий ущерб, выручка, прибыль или LTV банка. Дат ухода и комиссий нет.
-Валюта в описании <code>Total_Trans_Amt</code> явно не задана, поэтому используем <strong>денежные единицы (д.е.)</strong>.</p>
-<p>Для выбора крупных сегментов используем заранее заданный порог <strong>n ≥ 100</strong>.
-Он уменьшает влияние малых групп, но сам по себе не доказывает статистическую значимость.
-Малые сегменты остаются в полных таблицах с предупреждением.</p>
+<h2 id="1.-%D0%A7%D1%82%D0%BE-%D0%B1%D1%83%D0%B4%D0%B5%D0%BC-%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C">1. Что будем считать<a class="anchor-link" href="#1.-%D0%A7%D1%82%D0%BE-%D0%B1%D1%83%D0%B4%D0%B5%D0%BC-%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C">¶</a></h2><p>В таблице одна строка соответствует одному клиенту, его ID — <code>CLIENTNUM</code>.
+Здесь есть сведения о клиенте, его активности за последние 12 месяцев и о том, остался ли он
+в банке. Других таблиц для анализа не требуется.</p>
+<p>Точные даты наблюдения и ухода не указаны. Поэтому по этой выгрузке можно сравнить клиентов,
+но нельзя проследить отток по месяцам или проверить, растёт ли он со временем.</p>
+<p><strong>Доля оттока</strong> — число ушедших, делённое на число клиентов в своей группе.
+Для расчёта использую флаг <code>is_churned</code>: 1 означает уход, 0 — сохранение клиента.
+Среднее этого флага как раз даёт нужную долю.</p>
+<p>Для оценки масштаба ухода сложу <code>Total_Trans_Amt</code> у ушедших клиентов — их оборот за 12 месяцев.
+Дальше называю эту сумму <strong>оборотом ушедших</strong>. Она отвечает на вопрос о потерянном обороте
+лишь приближённо: сколько операций клиент совершил бы после ухода, нам неизвестно.
+Комиссий и маржи в таблице тоже нет, поэтому перевести эту сумму в убыток банка нельзя.
+Валюта не названа — суммы указаны в <strong>денежных единицах (д.е.)</strong>.</p>
+<p>При выборе приоритетов ориентируюсь на группы хотя бы из <strong>100 клиентов</strong>.
+Это помогает не делать далеко идущих выводов по нескольким наблюдениям.
+Малые группы остаются в таблицах с отдельной отметкой; сам порог не доказывает значимость различий.</p>
 </div>
 </div>
 </div>
@@ -7919,12 +7921,13 @@ pandas: 3.1.2 | NumPy: 2.5.5 | matplotlib: 3.11.2
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.-%D0%98%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C">2. Исходные данные и словарь<a class="anchor-link" href="#2.-%D0%98%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C">¶</a></h2><p>Источник — <strong>учебная изменённая версия BankChurners</strong> из предоставленного <code>bank-churners.zip</code>.
-Описание внутри архива называет исходный набор: Sakshi Goyal, <em>Credit Card customers</em>,
-Kaggle, <code>sakshigoyal7/credit-card-customers</code>, CC0. Для анализа используется именно учебный CSV,
-а не подмена данными из интернета. Оригинальное описание сохранено рядом с CSV.</p>
-<p>Хеш SHA-256 позволяет проверить, что использована та же версия файла.
-Числовые ID читаем строками: с ними не выполняют арифметику.</p>
+<h2 id="2.-%D0%97%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8">2. Знакомство с данными<a class="anchor-link" href="#2.-%D0%97%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE-%D1%81-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8">¶</a></h2><p>Использую BankChurners из предоставленного архива <code>bank-churners.zip</code>.
+Это учебная версия набора Sakshi Goyal, <em>Credit Card customers</em>
+(<code>sakshigoyal7/credit-card-customers</code>, Kaggle, CC0), с изменениями для курса.
+Описание из архива сохранено в <code>data/README_source.md</code>.</p>
+<p>Ниже проверю размер таблицы, типы колонок и несколько первых строк.
+Хеш SHA-256 фиксирует версию исходного файла. ID читаю как текст: он нужен для сопоставления
+клиентов, а не для арифметики.</p>
 </div>
 </div>
 </div>
@@ -8497,10 +8500,10 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.-%D0%90%D1%83%D0%B4%D0%B8%D1%82-%D0%B8-%D0%BE%D0%B1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0">3. Аудит и обоснованная очистка<a class="anchor-link" href="#3.-%D0%90%D1%83%D0%B4%D0%B8%D1%82-%D0%B8-%D0%BE%D0%B1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0">¶</a></h2><p>Проверяем не только <code>isna()</code>, но и смысловые пропуски <code>Unknown</code>, ключи, категории,
-допустимые диапазоны и согласованность связанных полей. Наличие выброса не означает ошибку:
-например, нулевая задолженность и отношение Q4/Q1 больше 1 допустимы.
-Ни одна строка не удаляется из-за необычного возраста, высокого лимита или <code>Unknown</code>.</p>
+<h2 id="3.-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%B8-%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85">3. Проверка и очистка данных<a class="anchor-link" href="#3.-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%B8-%D0%BE%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85">¶</a></h2><p>Отсутствие пустых ячеек ещё не означает, что с данными всё в порядке.
+Проверю значения <code>Unknown</code>, повторяющиеся ID, категории, диапазоны чисел и связь между полями.
+Отдельно разберу необычные значения: высокий лимит или нулевая задолженность сами по себе
+не повод удалять клиента.</p>
 </div>
 </div>
 </div>
@@ -8814,14 +8817,15 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.1.-%D0%9B%D0%B8%D0%BC%D0%B8%D1%82:-%D0%BE%D0%B1%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D0%BC%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B0-%D0%B8-%D0%B2%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5">3.1. Лимит: обнаружение ошибки масштаба и восстановление<a class="anchor-link" href="#3.1.-%D0%9B%D0%B8%D0%BC%D0%B8%D1%82:-%D0%BE%D0%B1%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D0%BC%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1%D0%B0-%D0%B8-%D0%B2%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5">¶</a></h3><p>В этой выгрузке у подавляющего большинства строк выполняется связь
-<code>Credit_Limit ≈ Total_Revolving_Bal + Avg_Open_To_Buy</code>. По описанию доступный остаток — средний,
-поэтому в произвольной банковской системе это не обязано быть точным равенством.
-Здесь связь сначала проверяется на самих данных и используется вместе со вторым свидетельством:
-аномальные лимиты примерно в <strong>1000 раз меньше</strong> согласованной величины.</p>
-<p>Часть значений при таком преобразовании округлена: простое умножение на 1000 не восстанавливает
-дробную часть. Поэтому исправляем только подтверждённые строки суммой двух согласованных полей,
-а не ставим медиану и не исправляем все низкие значения автоматически.</p>
+<h3 id="3.1.-%D0%A7%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D1%88%D0%BB%D0%BE-%D1%81-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D0%BC-%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%BC">3.1. Что произошло с кредитным лимитом<a class="anchor-link" href="#3.1.-%D0%A7%D1%82%D0%BE-%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D1%88%D0%BB%D0%BE-%D1%81-%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%BD%D1%8B%D0%BC-%D0%BB%D0%B8%D0%BC%D0%B8%D1%82%D0%BE%D0%BC">¶</a></h3><p>У большинства клиентов в этой таблице лимит совпадает с суммой задолженности и доступного остатка:
+<code>Credit_Limit ≈ Total_Revolving_Bal + Avg_Open_To_Buy</code>.
+У части строк лимит примерно в <strong>1000 раз меньше</strong> этой суммы — это указывает на ошибку масштаба.</p>
+<p>Восстанавливаю только строки, для которых подтверждается именно такое расхождение.
+У некоторых значений при уменьшении масштаба потерялась дробная часть, поэтому простого
+умножения на 1000 недостаточно. Для них, как и для остальных подтверждённых случаев,
+использую сумму задолженности и доступного остатка. Затем сверяю результат с долей использования лимита.</p>
+<p>Такое восстановление подходит именно этой выгрузке. По описанию доступный остаток является средним,
+и в другой банковской системе его сумма с задолженностью не обязательно будет точно равна лимиту.</p>
 </div>
 </div>
 </div>
@@ -8988,14 +8992,13 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.2.-%D0%9A%D0%B0%D1%80%D1%82%D1%8B-Staff:-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BF%D0%B8%D0%B9-%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D0%B5%D0%BC%D0%BE%D0%B9-%D0%B1%D0%B0%D0%B7%D1%8B">3.2. Карты Staff: проверка копий и границ исследуемой базы<a class="anchor-link" href="#3.2.-%D0%9A%D0%B0%D1%80%D1%82%D1%8B-Staff:-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BF%D0%B8%D0%B9-%D0%B8-%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86-%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D0%B5%D0%BC%D0%BE%D0%B9-%D0%B1%D0%B0%D0%B7%D1%8B">¶</a></h3><p><code>Staff</code> — отдельная категория, которую нельзя молча объединять с обычными картами.
-Проверяем более сильный признак: повторяется ли профиль клиента при другом ID.
-Для сопоставления исключаем ID, тип карты и три поля, связанные с лимитом.
-Оставляем статус ухода, демографию, активность, транзакции и два выхода классификатора.</p>
-<p>Если все эти поля совпадают с обычным клиентом, запись рассматривается как подозрительная
-копия/служебная запись. Это аналитическое решение, а не подтверждённая история появления данных:
-без владельца источника нельзя доказать происхождение. Основной отчёт строим по обычным картам,
-<code>Staff</code> сохраняем в карантин и ниже показываем чувствительность к их включению.</p>
+<h3 id="3.2.-%D0%97%D0%B0%D1%87%D0%B5%D0%BC-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-Staff">3.2. Зачем отдельно рассматривать Staff<a class="anchor-link" href="#3.2.-%D0%97%D0%B0%D1%87%D0%B5%D0%BC-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-Staff">¶</a></h3><p>В категории карт есть значение <code>Staff</code>. Проверю, не повторяют ли эти записи обычных клиентов
+с другими ID. Сравню профиль, статус ухода, активность, транзакции и два выхода классификатора;
+ID, тип карты и три поля, связанные с лимитом, в сравнение не включаю.</p>
+<p>Совпадение всех этих признаков — основание считать запись подозрительной копией,
+хотя точную причину её появления может объяснить только владелец выгрузки.
+Основной анализ проведу по обычным картам. Записи Staff сохраню отдельно, а позже проверю,
+как их включение меняет результат.</p>
 </div>
 </div>
 </div>
@@ -9149,8 +9152,8 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Проверка / проблема'</span><span class="p">,</span> <span class="s1">'Затронуто строк'</span><span class="p">,</span> <span class="s1">'Решение и причина'</span><span class="p">])</span>
 <span class="n">display</span><span class="p">(</span><span class="n">audit_log</span><span class="p">)</span>
 <span class="n">save_table</span><span class="p">(</span><span class="n">audit_log</span><span class="p">,</span> <span class="s1">'cleaning_audit'</span><span class="p">)</span>
-<span class="n">show_text</span><span class="p">(</span><span class="s1">'Числа в журнале **не складываются**: одна строка может иметь несколько проблем. '</span>
-          <span class="s1">'Удалены из основной аналитической базы только записи Staff; исходный CSV не изменён.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="s1">'Одна строка могла попасть сразу в несколько проверок, поэтому числа в журнале не нужно складывать. '</span>
+          <span class="s1">'Из основной выборки исключены только записи Staff. Исходный CSV сохранён как был.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -9253,7 +9256,7 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p>Числа в журнале <strong>не складываются</strong>: одна строка может иметь несколько проблем. Удалены из основной аналитической базы только записи Staff; исходный CSV не изменён.</p>
+<p>Одна строка могла попасть сразу в несколько проверок, поэтому числа в журнале не нужно складывать. Из основной выборки исключены только записи Staff. Исходный CSV сохранён как был.</p>
 </div>
 </div>
 </div>
@@ -9264,9 +9267,10 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="4.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-1.-%D0%93%D0%B4%D0%B5-%D0%B2%D1%8B%D1%81%D0%BE%D0%BA-%D0%BE%D1%82%D1%82%D0%BE%D0%BA-%D0%B8-%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD-%D1%81-%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BC?">4. Вопрос 1. Где высок отток и какой оборот связан с уходом?<a class="anchor-link" href="#4.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-1.-%D0%93%D0%B4%D0%B5-%D0%B2%D1%8B%D1%81%D0%BE%D0%BA-%D0%BE%D1%82%D1%82%D0%BE%D0%BA-%D0%B8-%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD-%D1%81-%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BC?">¶</a></h2><p>Сначала считаем общий уровень, затем сегменты. Для каждой группы показываем размер базы,
-число ушедших, их долю, отклонение от общего уровня в процентных пунктах и оборот ушедших.
-Процентные пункты — разность долей, умноженная на 100, а не относительный прирост.</p>
+<h2 id="4.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-1.-%D0%92-%D0%BA%D0%B0%D0%BA%D0%B8%D1%85-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D1%85-%D0%B2%D1%8B%D1%88%D0%B5-%D0%BE%D1%82%D1%82%D0%BE%D0%BA-%D0%B8-%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD-%D1%81-%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BC?">4. Вопрос 1. В каких группах выше отток и какой оборот связан с уходом?<a class="anchor-link" href="#4.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-1.-%D0%92-%D0%BA%D0%B0%D0%BA%D0%B8%D1%85-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D1%85-%D0%B2%D1%8B%D1%88%D0%B5-%D0%BE%D1%82%D1%82%D0%BE%D0%BA-%D0%B8-%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD-%D1%81-%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BC?">¶</a></h2><p>Начну с общего уровня, чтобы было с чем сравнивать отдельные группы.
+Для каждой группы посчитаю число клиентов, число ушедших, долю ухода и оборот ушедших.
+Так можно увидеть и частоту ухода, и размер проблемы для банка.</p>
+<p>Разницу с общим уровнем покажу в процентных пунктах: это разность двух долей, умноженная на 100.</p>
 </div>
 </div>
 </div>
@@ -9292,10 +9296,11 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <span class="n">status_summary</span><span class="p">[</span><span class="s1">'turnover_share'</span><span class="p">]</span> <span class="o">=</span> <span class="n">status_summary</span><span class="p">[</span><span class="s1">'turnover'</span><span class="p">]</span> <span class="o">/</span> <span class="n">total_turnover</span>
 <span class="n">display</span><span class="p">(</span><span class="n">status_summary</span><span class="p">)</span>
 <span class="n">save_table</span><span class="p">(</span><span class="n">status_summary</span><span class="p">,</span> <span class="s1">'status_summary'</span><span class="p">)</span>
-<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'**Ответ по всей базе:** </span><span class="si">{</span><span class="n">n_churned</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> ушедших из </span><span class="si">{</span><span class="n">n_clients</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">, '</span>
-          <span class="sa">f</span><span class="s1">'отток **</span><span class="si">{</span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">**. Оборот ушедших за 12 месяцев — '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.**, или **</span><span class="si">{</span><span class="n">lost_turnover</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">total_turnover</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** '</span>
-          <span class="sa">f</span><span class="s1">'оборота выборки. Это масштаб связанного с уходом оборота, не оценка прибыли или будущего убытка.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'После очистки в выборке осталось **</span><span class="si">{</span><span class="n">n_clients</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> клиентов**. Из них ушли '</span>
+          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">n_churned</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">**, или **</span><span class="si">{</span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** — примерно каждый шестой. '</span>
+          <span class="sa">f</span><span class="s1">'За 12 месяцев на ушедших пришлось **</span><span class="si">{</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е. оборота**, '</span>
+          <span class="sa">f</span><span class="s1">'то есть **</span><span class="si">{</span><span class="n">lost_turnover</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">total_turnover</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** всей суммы операций. '</span>
+          <span class="s1">'Эта величина показывает масштаб ухода, но не говорит, сколько банк недополучил прибыли.'</span><span class="p">)</span>
 
 <span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mf">11.5</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">))</span>
 <span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="n">column</span><span class="p">,</span> <span class="n">title</span><span class="p">,</span> <span class="n">xlabel</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">[</span>
@@ -9380,7 +9385,7 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p><strong>Ответ по всей базе:</strong> 1,627 ушедших из 10,127, отток <strong>16.07%</strong>. Оборот ушедших за 12 месяцев — <strong>5,035,607 д.е.</strong>, или <strong>11.29%</strong> оборота выборки. Это масштаб связанного с уходом оборота, не оценка прибыли или будущего убытка.</p>
+<p>После очистки в выборке осталось <strong>10,127 клиентов</strong>. Из них ушли <strong>1,627</strong>, или <strong>16.07%</strong> — примерно каждый шестой. За 12 месяцев на ушедших пришлось <strong>5,035,607 д.е. оборота</strong>, то есть <strong>11.29%</strong> всей суммы операций. Эта величина показывает масштаб ухода, но не говорит, сколько банк недополучил прибыли.</p>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -9396,10 +9401,17 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%D0%A1%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F:-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C">Сегментация: поведение и профиль<a class="anchor-link" href="#%D0%A1%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F:-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C">¶</a></h3><p>Границы выбраны для интерпретации, а не перебором для максимальной доли оттока:
-транзакции — до 40 / 41–60 / 61–80 / 81 и более; число продуктов — 1–2 / 3–4 / 5–6;
-месяцы без активности — 0–1 / 2 / 3 / 4 и более; Q4/Q1 числа транзакций — ≤0,5 / (0,5;0,75] / (0,75;1] / &gt;1.
-У <code>pd.cut</code> правая граница включается. Q4/Q1 = 0,5 означает, что в Q4 транзакций вдвое меньше, чем в Q1.</p>
+<h3 id="%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B">Как разделить клиентов на группы<a class="anchor-link" href="#%D0%9A%D0%B0%D0%BA-%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B">¶</a></h3><p>Для поведения выбрала простые, понятные интервалы:</p>
+<ul>
+<li>число транзакций за год: до 40, 41–60, 61–80 и 81 или больше;</li>
+<li>число продуктов банка: 1–2, 3–4 и 5 или больше;</li>
+<li>месяцы без активности: 0–1, 2, 3 и 4 или больше;</li>
+<li>отношение числа операций Q4/Q1: до 0,5; от 0,5 до 0,75; от 0,75 до 1; больше 1.</li>
+</ul>
+<p>В <code>pd.cut</code> правая граница включается: например, 0,5 попадает в первую группу,
+а 0,75 — во вторую. Значение Q4/Q1 = 0,5 означает, что в четвёртом квартале
+операций было вдвое меньше, чем в первом.</p>
+<p>Помимо поведения посмотрю тип карты и профиль клиента. Для небольших групп выводы будут осторожнее.</p>
 </div>
 </div>
 </div>
@@ -10395,14 +10407,16 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 
 <span class="n">top_transactions</span> <span class="o">=</span> <span class="n">segments</span><span class="p">[</span><span class="s1">'Транзакций за год'</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'41–60'</span><span class="p">]</span>
 <span class="n">decline_segment</span> <span class="o">=</span> <span class="n">segments</span><span class="p">[</span><span class="s1">'Q4/Q1 числа транзакций'</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s1">'≤0,50'</span><span class="p">]</span>
-<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'**Ответ о сегментах:** в группе 41–60 транзакций отток '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">churn_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** (</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">churned</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> из '</span>
-          <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">clients</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">), оборот ушедших — **</span><span class="si">{</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.** '</span>
-          <span class="sa">f</span><span class="s1">'При Q4/Q1 числа транзакций ≤0,50 отток **</span><span class="si">{</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">churn_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** '</span>
-          <span class="sa">f</span><span class="s1">'(</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">churned</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> из </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">clients</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">), '</span>
-          <span class="sa">f</span><span class="s1">'оборот ушедших — **</span><span class="si">{</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.** '</span>
-          <span class="s1">'Это разные разрезы с пересечениями; их обороты нельзя складывать. '</span>
-          <span class="s1">'Для сравнения рисков используем долю, а для масштаба проблемы — число клиентов и оборот.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'По числу операций выделяется группа **41–60 транзакций за год**: '</span>
+          <span class="sa">f</span><span class="s1">'из </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">clients</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> клиентов ушли </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">churned</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">, '</span>
+          <span class="sa">f</span><span class="s1">'отток составил **</span><span class="si">{</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">churn_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">**. '</span>
+          <span class="sa">f</span><span class="s1">'Оборот ушедших в этой группе — **</span><span class="si">{</span><span class="n">top_transactions</span><span class="o">.</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.**</span><span class="se">\n\n</span><span class="s1">'</span>
+          <span class="sa">f</span><span class="s1">'Ещё заметнее различие у клиентов с **Q4/Q1 числа операций ≤0,50**: '</span>
+          <span class="sa">f</span><span class="s1">'ушли </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">churned</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> из </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">clients</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">, '</span>
+          <span class="sa">f</span><span class="s1">'или **</span><span class="si">{</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">churn_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">**. Их оборот — '</span>
+          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">decline_segment</span><span class="o">.</span><span class="n">lost_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.** '</span>
+          <span class="s1">'Поэтому снижение активности стоит рассмотреть как один из сигналов для удержания. '</span>
+          <span class="s1">'Эти группы пересекаются: один клиент может попасть в обе, так что складывать их обороты нельзя.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -10419,7 +10433,8 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p><strong>Ответ о сегментах:</strong> в группе 41–60 транзакций отток <strong>36.98%</strong> (780 из 2,109), оборот ушедших — <strong>2,137,545 д.е.</strong> При Q4/Q1 числа транзакций ≤0,50 отток <strong>49.31%</strong> (755 из 1,531), оборот ушедших — <strong>1,651,790 д.е.</strong> Это разные разрезы с пересечениями; их обороты нельзя складывать. Для сравнения рисков используем долю, а для масштаба проблемы — число клиентов и оборот.</p>
+<p>По числу операций выделяется группа <strong>41–60 транзакций за год</strong>: из 2,109 клиентов ушли 780, отток составил <strong>36.98%</strong>. Оборот ушедших в этой группе — <strong>2,137,545 д.е.</strong></p>
+<p>Ещё заметнее различие у клиентов с <strong>Q4/Q1 числа операций ≤0,50</strong>: ушли 755 из 1,531, или <strong>49.31%</strong>. Их оборот — <strong>1,651,790 д.е.</strong> Поэтому снижение активности стоит рассмотреть как один из сигналов для удержания. Эти группы пересекаются: один клиент может попасть в обе, так что складывать их обороты нельзя.</p>
 </div>
 </div>
 </div>
@@ -10430,9 +10445,11 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-2.-%D0%A7%D0%B5%D0%BC-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%88%D0%B5%D0%B4%D1%88%D0%B8%D1%85-%D0%B8-%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F?">5. Вопрос 2. Чем различается поведение ушедших и оставшихся?<a class="anchor-link" href="#5.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-2.-%D0%A7%D0%B5%D0%BC-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D1%83%D1%88%D0%B5%D0%B4%D1%88%D0%B8%D1%85-%D0%B8-%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F?">¶</a></h2><p>Сравниваем и средние, и медианы: медиана показывает типичного клиента и менее чувствительна
-к высоким значениям. Для Q4/Q1 сравниваем отношения, не выдавая разность отношений за
-процент изменения конкретного клиента. Контакты с банком не равны жалобам, причины контактов неизвестны.</p>
+<h2 id="5.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-2.-%D0%A7%D0%B5%D0%BC-%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B0%D1%8E%D1%82%D1%81%D1%8F-%D1%83%D1%88%D0%B5%D0%B4%D1%88%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B?">5. Вопрос 2. Чем отличаются ушедшие клиенты?<a class="anchor-link" href="#5.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-2.-%D0%A7%D0%B5%D0%BC-%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B0%D1%8E%D1%82%D1%81%D1%8F-%D1%83%D1%88%D0%B5%D0%B4%D1%88%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B?">¶</a></h2><p>Сравню средние и медианы основных показателей. Среднее учитывает все значения,
+а медиана помогает понять, как выглядит типичный клиент, без сильного влияния крайних наблюдений.
+Для Q4/Q1 сравниваю сами отношения числа и суммы операций между кварталами.</p>
+<p>Число контактов с банком рассматриваю отдельно: в таблице нет причин обращений,
+поэтому называть их жалобами было бы неверно.</p>
 </div>
 </div>
 </div>
@@ -10481,16 +10498,17 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
     <span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="sa">f</span><span class="s1">'Медиана ушедших </span><span class="si">{</span><span class="n">leave</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">, оставшихся </span><span class="si">{</span><span class="n">stay</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">'</span><span class="p">,</span> <span class="n">xlabel</span><span class="o">=</span><span class="n">xlabel</span><span class="p">)</span>
 <span class="n">finish_figure</span><span class="p">(</span><span class="n">fig</span><span class="p">,</span> <span class="s1">'03_behavior_distributions'</span><span class="p">)</span>
 
-<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'**Ответ:** у ушедших медиана числа транзакций — '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Ct"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">** против '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Ct"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Остались"</span><span class="p">]</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">**, медиана оборота — '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Amt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1">** против '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Amt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Остались"</span><span class="p">]</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.** '</span>
-          <span class="sa">f</span><span class="s1">'Медиана отношения Q4/Q1 числа транзакций — '</span>
-          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Ct_Chng_Q4_Q1"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1">** против '</span>
+<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Ушедшие клиенты пользовались картой реже: медиана числа операций у них '</span>
+          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Ct"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1"> за год**, у оставшихся — '</span>
+          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Ct"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Остались"</span><span class="p">]</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">**. '</span>
+          <span class="sa">f</span><span class="s1">'Медианный оборот тоже ниже: **</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Amt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1">** '</span>
+          <span class="sa">f</span><span class="s1">'против **</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Trans_Amt"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Остались"</span><span class="p">]</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.**</span><span class="se">\n\n</span><span class="s1">'</span>
+          <span class="sa">f</span><span class="s1">'К четвёртому кварталу активность ушедших снижалась сильнее: медиана Q4/Q1 числа операций '</span>
+          <span class="sa">f</span><span class="s1">'составила **</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Ct_Chng_Q4_Q1"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Ушли"</span><span class="p">]</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1">** против '</span>
           <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">medians</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"Total_Ct_Chng_Q4_Q1"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Остались"</span><span class="p">]</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1">**. '</span>
-          <span class="sa">f</span><span class="s1">'Медианы неактивности — **3 против 2 месяцев**, контактов — **3 против 2**. '</span>
-          <span class="s1">'Эти признаки связаны с уходом в срезе; они не доказывают его причину и могут частично отражать уже начавшийся уход.'</span><span class="p">)</span>
+          <span class="s1">'У них также больше месяцев без активности — медиана 3 против 2 — и больше контактов с банком: 3 против 2. '</span>
+          <span class="s1">'Вместе это указывает на снижение использования карты. Но дат недостаточно, чтобы понять, '</span>
+          <span class="s1">'было ли оно ранним предупреждением или уже следствием решения уйти.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -10631,7 +10649,8 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p><strong>Ответ:</strong> у ушедших медиана числа транзакций — <strong>43</strong> против <strong>71</strong>, медиана оборота — <strong>2,329</strong> против <strong>4,100 д.е.</strong> Медиана отношения Q4/Q1 числа транзакций — <strong>0.531</strong> против <strong>0.721</strong>. Медианы неактивности — <strong>3 против 2 месяцев</strong>, контактов — <strong>3 против 2</strong>. Эти признаки связаны с уходом в срезе; они не доказывают его причину и могут частично отражать уже начавшийся уход.</p>
+<p>Ушедшие клиенты пользовались картой реже: медиана числа операций у них <strong>43 за год</strong>, у оставшихся — <strong>71</strong>. Медианный оборот тоже ниже: <strong>2,329</strong> против <strong>4,100 д.е.</strong></p>
+<p>К четвёртому кварталу активность ушедших снижалась сильнее: медиана Q4/Q1 числа операций составила <strong>0.531</strong> против <strong>0.721</strong>. У них также больше месяцев без активности — медиана 3 против 2 — и больше контактов с банком: 3 против 2. Вместе это указывает на снижение использования карты. Но дат недостаточно, чтобы понять, было ли оно ранним предупреждением или уже следствием решения уйти.</p>
 </div>
 </div>
 </div>
@@ -10642,13 +10661,13 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="6.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-3.-%D0%9A%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%B2-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%89%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E?">6. Вопрос 3. Кого включить в удерживающую кампанию?<a class="anchor-link" href="#6.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-3.-%D0%9A%D0%BE%D0%B3%D0%BE-%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C-%D0%B2-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%89%D1%83%D1%8E-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E?">¶</a></h2><p>Предлагаем <strong>проверяемое правило для пилота</strong>, а не прогнозную модель:
-не более 60 транзакций за год <strong>и</strong> Q4/Q1 числа транзакций ≤0,50.
-Так объединяем низкую активность со снижением числа операций как минимум вдвое.
-Пороги округлённые и заранее объявлены; ниже проверяем соседние варианты без выбора победителя.</p>
-<p>Сначала описываем правило на всей исторической базе. Затем адресатами делаем <strong>только оставшихся</strong>:
-ушедшим нельзя приписывать статус действующего клиента. Историческая доля оттока в группе
-помогает сформулировать гипотезу, но не является прогнозной вероятностью для адресатов.</p>
+<h2 id="6.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-3.-%D0%A1-%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F?">6. Вопрос 3. С кого начать кампанию удержания?<a class="anchor-link" href="#6.-%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81-3.-%D0%A1-%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8E-%D1%83%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D1%8F?">¶</a></h2><p>Для первого пилота предлагаю понятное правило: <strong>не больше 60 транзакций за год
+и Q4/Q1 числа транзакций не выше 0,50</strong>. Это клиенты с невысокой годовой активностью,
+у которых число операций к четвёртому кварталу сократилось как минимум вдвое.</p>
+<p>Сначала посмотрю, насколько часто уходили клиенты с таким сочетанием признаков во всей выборке.
+В список участников включу только тех, кто на момент среза оставался клиентом банка.
+Порог выбран для описательного анализа; ниже сравню его с соседними вариантами.
+Это кандидат для проверки на новых данных, а не уже проверенная модель будущего ухода.</p>
 </div>
 </div>
 </div>
@@ -10682,14 +10701,15 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
     <span class="s1">'Их наблюдаемый годовой оборот, д.е.'</span><span class="p">:</span> <span class="n">campaign_turnover</span><span class="p">,</span>
 <span class="p">}]))</span>
 
-<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'**Ответ:** пригласить в пилот **</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">campaign</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> действующих клиентов** '</span>
-          <span class="s1">'с ≤60 транзакциями за год и Q4/Q1 числа транзакций ≤0,50. '</span>
-          <span class="sa">f</span><span class="s1">'В исторической группе отток **</span><span class="si">{</span><span class="n">rule_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** '</span>
-          <span class="sa">f</span><span class="s1">'(</span><span class="si">{</span><span class="n">rule_churned</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> из </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">historical_group</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1">), '</span>
-          <span class="sa">f</span><span class="s1">'в **</span><span class="si">{</span><span class="n">rule_rate</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1"> раза** выше общего. '</span>
-          <span class="sa">f</span><span class="s1">'Правило охватывает **</span><span class="si">{</span><span class="n">captured_churn_share</span><span class="si">:</span><span class="s1">.1%</span><span class="si">}</span><span class="s1">** всех ушедших. '</span>
-          <span class="sa">f</span><span class="s1">'Наблюдаемый оборот действующих адресатов — **</span><span class="si">{</span><span class="n">campaign_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е.** '</span>
-          <span class="s1">'Это объём пилота и масштаб оборота, а не обещанный предотвращённый ущерб.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Для первого пилота предлагаю **</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">campaign</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> действующего клиента** '</span>
+          <span class="s1">'с не более чем 60 транзакциями за год и Q4/Q1 числа операций ≤0,50. '</span>
+          <span class="sa">f</span><span class="s1">'Во всей выборке под это правило попали </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">historical_group</span><span class="p">)</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> клиентов; '</span>
+          <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">rule_churned</span><span class="si">:</span><span class="s1">,</span><span class="si">}</span><span class="s1"> из них ушли. Это **</span><span class="si">{</span><span class="n">rule_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">**, '</span>
+          <span class="sa">f</span><span class="s1">'в **</span><span class="si">{</span><span class="n">rule_rate</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1"> раза** выше общего уровня. '</span>
+          <span class="sa">f</span><span class="s1">'В группе оказалось **</span><span class="si">{</span><span class="n">captured_churn_share</span><span class="si">:</span><span class="s1">.1%</span><span class="si">}</span><span class="s1">** всех ушедших.</span><span class="se">\n\n</span><span class="s1">'</span>
+          <span class="sa">f</span><span class="s1">'Оборот оставшихся клиентов из списка составляет **</span><span class="si">{</span><span class="n">campaign_turnover</span><span class="si">:</span><span class="s1">,.0f</span><span class="si">}</span><span class="s1"> д.е. за год**. '</span>
+          <span class="s1">'Это достаточно конкретная аудитория для проверки гипотезы. Сколько клиентов получится удержать '</span>
+          <span class="s1">'и какая часть оборота сохранится благодаря кампании, покажет только пилот.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -10744,7 +10764,8 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p><strong>Ответ:</strong> пригласить в пилот <strong>571 действующих клиентов</strong> с ≤60 транзакциями за год и Q4/Q1 числа транзакций ≤0,50. В исторической группе отток <strong>56.68%</strong> (747 из 1,318), в <strong>3.53 раза</strong> выше общего. Правило охватывает <strong>45.9%</strong> всех ушедших. Наблюдаемый оборот действующих адресатов — <strong>970,817 д.е.</strong> Это объём пилота и масштаб оборота, а не обещанный предотвращённый ущерб.</p>
+<p>Для первого пилота предлагаю <strong>571 действующего клиента</strong> с не более чем 60 транзакциями за год и Q4/Q1 числа операций ≤0,50. Во всей выборке под это правило попали 1,318 клиентов; 747 из них ушли. Это <strong>56.68%</strong>, в <strong>3.53 раза</strong> выше общего уровня. В группе оказалось <strong>45.9%</strong> всех ушедших.</p>
+<p>Оборот оставшихся клиентов из списка составляет <strong>970,817 д.е. за год</strong>. Это достаточно конкретная аудитория для проверки гипотезы. Сколько клиентов получится удержать и какая часть оборота сохранится благодаря кампании, покажет только пилот.</p>
 </div>
 </div>
 </div>
@@ -10755,20 +10776,22 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8">Как проверить полезность кампании<a class="anchor-link" href="#%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8">¶</a></h3><ol>
-<li>На новой дате отсечения убедиться, что все признаки были доступны <strong>до</strong> периода будущего ухода.
-Срез не позволяет подтвердить такую последовательность, поэтому применять правило в продажах рано.</li>
-<li>Уточнить причину снижения активности коротким сервисным контактом; проверить доступность
-карты и подходящие предложения. Не назначать всем скидку без оценки её стоимости.</li>
-<li>После проверки свежести данных случайно разделить подходящих действующих клиентов
-на тест и контроль примерно 1:1. Контроль обслуживается обычным образом, тест получает контакт.</li>
-<li>Через согласованный горизонт (например, 90 дней) сравнить долю ухода и оборот <strong>на одного
-изначально назначенного клиента</strong>, включая не ответивших. Отдельно учесть стоимость контактов,
-бонусов и маржу банка. Нужный размер эксперимента рассчитать после выбора минимального эффекта.</li>
+<h3 id="%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C,-%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BB%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F">Как проверить, поможет ли кампания<a class="anchor-link" href="#%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C,-%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D0%BB%D0%B8-%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F">¶</a></h3><p>Перед запуском нужно убедиться на свежих данных, что снижение активности видно <strong>до ухода</strong>,
+а не становится известно уже после него. В текущем срезе такой последовательности дат нет.</p>
+<p>Если правило подтвердится, следующий шаг — небольшой пилот:</p>
+<ol>
+<li>Связаться с клиентами и выяснить, почему они стали реже пользоваться картой.
+По итогам предложить подходящую помощь или продукт; стоимость предложения оценить заранее.</li>
+<li>Случайно разделить подходящих действующих клиентов примерно поровну на тест и контроль.
+Тестовая группа получает контакт, контрольная — обычное обслуживание.</li>
+<li>Через согласованный срок, например 90 дней, сравнить уход и оборот на одного клиента,
+изначально попавшего в группу. Учесть и тех, кто не ответил, а также расходы на контакты и бонусы.
+До начала теста выбрать минимальный полезный эффект и рассчитать необходимый размер групп.</li>
 </ol>
-<p>Ожидаемое направление эффекта — уменьшение ухода и сохранение оборота; величина пока неизвестна.
-Ниже только прозрачный сценарий при условном эффекте <strong>+1 / +3 / +5 процентных пунктов удержания</strong>.
-Предполагаем, что сохранённые клиенты имеют средний оборот адресатов. Это допущение, не прогноз.</p>
+<p>Ожидаю, что удачная кампания поможет сохранить часть клиентов, но её эффект пока не измерен.
+Поэтому ниже показываю три условных варианта: удержание вырастет на <strong>1, 3 или 5 процентных пунктов</strong>.
+В расчёте предполагается, что дополнительно сохранённые клиенты имеют средний оборот выбранной группы.
+Эти сценарии помогают оценить масштаб возможного результата, но не заменяют прогноз или эксперимент.</p>
 </div>
 </div>
 </div>
@@ -10863,9 +10886,9 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="7.-%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81:-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D1%8B-%D0%BB%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B-%D0%BA-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0?">7. Дополнительный вопрос: устойчивы ли выводы к решениям аналитика?<a class="anchor-link" href="#7.-%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81:-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D1%8B-%D0%BB%D0%B8-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B-%D0%BA-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0?">¶</a></h2><p>Проверяем три вещи: влияет ли исключение <code>Staff</code> на общий уровень, меняет ли исправление лимита
-ответы и насколько соседние границы кампании меняют размер аудитории.
-Отдельно сравниваем долю ухода у клиентов с <code>Unknown</code>: удаление таких строк могло бы сместить базу.</p>
+<h2 id="7.-%D0%9D%D0%B0%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D1%8F%D1%82-%D0%BE%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D1%85-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B9?">7. Насколько выводы зависят от принятых решений?<a class="anchor-link" href="#7.-%D0%9D%D0%B0%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D1%8F%D1%82-%D0%BE%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D1%85-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B9?">¶</a></h2><p>Проверю, что изменится, если вернуть Staff, оставить исходные лимиты или немного сдвинуть
+границы отбора для кампании. Ещё сравню клиентов с неизвестными данными о профиле и без них:
+их удаление могло бы изменить состав выборки.</p>
 </div>
 </div>
 </div>
@@ -10885,11 +10908,11 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'Сценарий'</span><span class="p">,</span> <span class="s1">'Клиентов'</span><span class="p">,</span> <span class="s1">'Доля ухода'</span><span class="p">,</span> <span class="s1">'Оборот ушедших, д.е.'</span><span class="p">,</span> <span class="s1">'Средний лимит, д.е.'</span><span class="p">])</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s1">'Сценарий'</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">sensitivity</span><span class="p">)</span>
 <span class="n">save_table</span><span class="p">(</span><span class="n">sensitivity</span><span class="p">,</span> <span class="s1">'cleaning_sensitivity'</span><span class="p">)</span>
-<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Без Staff доля ухода меняется с </span><span class="si">{</span><span class="n">raw_churn</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1"> до </span><span class="si">{</span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1"> '</span>
-          <span class="sa">f</span><span class="s1">'(**</span><span class="si">{</span><span class="p">(</span><span class="n">base_rate</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">raw_churn</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1"> п.п.**); оборот ушедших не меняется, '</span>
-          <span class="s1">'поскольку среди Staff нет ушедших. Исправление лимита не меняет статус или транзакции '</span>
-          <span class="s1">'и поэтому не меняет основной ответ об оттоке, но исправляет сравнение лимитов. '</span>
-          <span class="s1">'Небольшое изменение общего уровня не оправдывает игнорирование ошибки.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Если исключить Staff, доля ухода меняется с **</span><span class="si">{</span><span class="n">raw_churn</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** до '</span>
+          <span class="sa">f</span><span class="s1">'**</span><span class="si">{</span><span class="n">base_rate</span><span class="si">:</span><span class="s1">.2%</span><span class="si">}</span><span class="s1">** — всего на **</span><span class="si">{</span><span class="p">(</span><span class="n">base_rate</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">raw_churn</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="si">:</span><span class="s1">.3f</span><span class="si">}</span><span class="s1"> п.п.** '</span>
+          <span class="s1">'Оборот ушедших остаётся прежним: среди Staff нет ушедших клиентов. '</span>
+          <span class="s1">'Исправление лимитов также не влияет на отток и сумму транзакций, '</span>
+          <span class="s1">'но позволяет корректно сравнивать сами лимиты. Главные результаты сохраняются после очистки.'</span><span class="p">)</span>
 
 <span class="n">threshold_rows</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">transaction_threshold</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">70</span><span class="p">]:</span>
@@ -10904,8 +10927,9 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <span class="n">threshold_sensitivity</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">threshold_rows</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">threshold_sensitivity</span><span class="p">)</span>
 <span class="n">save_table</span><span class="p">(</span><span class="n">threshold_sensitivity</span><span class="p">,</span> <span class="s1">'threshold_sensitivity'</span><span class="p">)</span>
-<span class="n">show_text</span><span class="p">(</span><span class="s1">'Соседние пороги показывают компромисс между размером аудитории и исторической долей ухода. '</span>
-          <span class="s1">'Из этой же выборки нельзя выбрать доказанно лучший порог: проверка нужна на новом периоде.'</span><span class="p">)</span>
+<span class="n">show_text</span><span class="p">(</span><span class="s1">'При более мягких условиях в список попадёт больше клиентов, но историческая доля ухода '</span>
+          <span class="s1">'в группе тоже изменится. Таблица помогает выбрать разумный размер первой кампании. '</span>
+          <span class="s1">'Называть один из порогов лучшим пока рано: для этого нужен следующий период наблюдения.'</span><span class="p">)</span>
 
 <span class="n">has_unknown</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">unknown_columns</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s1">'Unknown'</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">unknown_sensitivity</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">has_unknown</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">clients</span><span class="o">=</span><span class="p">(</span><span class="s1">'CLIENTNUM'</span><span class="p">,</span> <span class="s1">'size'</span><span class="p">),</span> <span class="n">churn_rate</span><span class="o">=</span><span class="p">(</span><span class="s1">'is_churned'</span><span class="p">,</span> <span class="s1">'mean'</span><span class="p">))</span>
@@ -10983,7 +11007,7 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p>Без Staff доля ухода меняется с 15.99% до 16.07% (<strong>0.071 п.п.</strong>); оборот ушедших не меняется, поскольку среди Staff нет ушедших. Исправление лимита не меняет статус или транзакции и поэтому не меняет основной ответ об оттоке, но исправляет сравнение лимитов. Небольшое изменение общего уровня не оправдывает игнорирование ошибки.</p>
+<p>Если исключить Staff, доля ухода меняется с <strong>15.99%</strong> до <strong>16.07%</strong> — всего на <strong>0.071 п.п.</strong> Оборот ушедших остаётся прежним: среди Staff нет ушедших клиентов. Исправление лимитов также не влияет на отток и сумму транзакций, но позволяет корректно сравнивать сами лимиты. Главные результаты сохраняются после очистки.</p>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -11093,7 +11117,7 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-OutputArea-output" data-mime-type="text/markdown" tabindex="0">
-<p>Соседние пороги показывают компромисс между размером аудитории и исторической долей ухода. Из этой же выборки нельзя выбрать доказанно лучший порог: проверка нужна на новом периоде.</p>
+<p>При более мягких условиях в список попадёт больше клиентов, но историческая доля ухода в группе тоже изменится. Таблица помогает выбрать разумный размер первой кампании. Называть один из порогов лучшим пока рано: для этого нужен следующий период наблюдения.</p>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -11144,30 +11168,29 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="8.-%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%B0-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F">8. Решения для менеджера и ограничения<a class="anchor-link" href="#8.-%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%B0-%D0%B8-%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F">¶</a></h2><p><strong>Первый приоритет — падение активности.</strong> Проверить клиентов со снижением числа операций минимум
-вдвое и низкой годовой активностью. Это опирается на разницу транзакций между статусами и высокую
-историческую долю ухода в сегменте. Следующий шаг — пилот по рассчитанному списку действующих клиентов.</p>
-<p><strong>Второй приоритет — разобраться с обслуживанием.</strong> У ушедших больше контактов и месяцев без
-активности. Проверить темы обращений и проблемы использования карты; данные не говорят, что контакты
-вызывают уход. Проверять эффект по удержанию, а не по числу отправленных сообщений.</p>
-<p><strong>Качество данных — отдельная задача.</strong> Передать владельцу выгрузки список лимитов с ошибкой масштаба
-и совпадений Staff. Добавить проверки единиц измерения и уникальности профилей, чтобы ошибка
-не повторялась в следующих выгрузках.</p>
-<p>Ограничения, влияющие на решение:</p>
-<ul>
-<li>Один срез без дат ухода и наблюдения: нельзя оценить динамику, своевременность сигналов и будущий
-риск. В описании контекста есть обеспокоенность ростом ухода, но таблица этот рост не доказывает.</li>
-<li>Сумма операций — оборот, не доход или прибыль. Нельзя рассчитать ROI без маржи, стоимости контакта,
-предложения и измеренного дополнительного удержания. Примеры сценариев не являются прогнозом.</li>
-<li>Сравнения наблюдательные, без контроля смешивающих факторов: корреляция не доказывает причинность.
-По возрасту, полу, доходу и образованию нельзя обосновать ограничение доступа к продуктам.</li>
-<li>Малые группы (особенно Platinum) дают нестабильные доли; основной приоритет основан на крупных
-поведенческих группах. Порог n ≥ 100 не заменяет оценку неопределённости.</li>
-<li><code>Unknown</code> сохранены; неизвестно, случайно ли отсутствуют сведения. Выборка может не представлять
-текущий портфель банка, а учебные изменения ограничивают внешнее применение результатов.</li>
-<li>Исключение Staff обосновано совпадениями, но происхождение записей не подтверждено владельцем.
-Включение Staff рассмотрено отдельно. Правило кампании сформулировано на той же выборке,
-поэтому историческая доля ухода завышает уверенность, если трактовать её как качество прогноза.</li>
+<h2 id="8.-%D0%A7%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B8%D1%82%D1%8C-%D0%B1%D0%B0%D0%BD%D0%BA%D1%83">8. Что можно предложить банку<a class="anchor-link" href="#8.-%D0%A7%D1%82%D0%BE-%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B8%D1%82%D1%8C-%D0%B1%D0%B0%D0%BD%D0%BA%D1%83">¶</a></h2><p>Главный результат — уход чаще встречается у клиентов с низкой активностью и заметным снижением
+числа операций. Для первой проверки стоит начать с <strong>571 действующего клиента</strong>,
+у которых не больше 60 транзакций за год и Q4/Q1 числа операций не выше 0,50.
+На свежих данных нужно проверить своевременность этого сигнала, а затем провести пилот с контрольной группой.</p>
+<p>Отдельного внимания заслуживают обращения в банк. У ушедших клиентов контактов больше,
+но по одной их частоте нельзя понять причину. Разбор тем обращений поможет выяснить,
+сталкивались ли люди с проблемами обслуживания и какие из них банк может устранить.</p>
+<p>Наконец, стоит наладить проверки самой выгрузки: контролировать масштаб лимитов и разбирать
+повторяющиеся профили Staff. Это снизит риск получить неверный отчёт при следующем обновлении данных.</p>
+<h3 id="%D0%A7%D1%82%D0%BE-%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-%D0%BF%D0%BE%D0%BC%D0%BD%D0%B8%D1%82%D1%8C-%D0%BE-%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%B0%D1%85">Что важно помнить о результатах<a class="anchor-link" href="#%D0%A7%D1%82%D0%BE-%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE-%D0%BF%D0%BE%D0%BC%D0%BD%D0%B8%D1%82%D1%8C-%D0%BE-%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%B0%D1%85">¶</a></h3><ul>
+<li>В таблице нет дат ухода и наблюдения. Она позволяет сравнить группы, но не показывает,
+когда начался уход и можно ли было заранее заметить его признаки.</li>
+<li><strong>5,04 млн д.е. — оборот ушедших за 12 месяцев.</strong> Это не сумма, которую банк обязательно
+потеряет в будущем или сможет вернуть кампанией. Для оценки дохода и окупаемости нужны маржа и расходы.</li>
+<li>Найденные связи не доказывают причину ухода. Различия по полу, возрасту, доходу или образованию
+сами по себе не объясняют поведение и не обосновывают ограничения доступа к продуктам.</li>
+<li>Для малых групп, особенно Platinum, доли нестабильны. Приоритеты поэтому основаны на более крупных
+поведенческих группах; порог 100 клиентов не заменяет оценку неопределённости.</li>
+<li>Значения <code>Unknown</code> сохранены. Причины отсутствия этих сведений неизвестны,
+а учебная выборка может отличаться от сегодняшней клиентской базы банка.</li>
+<li>Staff исключены из-за совпадения профилей, но происхождение записей не подтверждено.
+Результат с ними тоже рассчитан. Правило кампании выбрано на этой же выборке,
+поэтому его будущую полезность ещё предстоит проверить.</li>
 </ul>
 </div>
 </div>
@@ -11178,8 +11201,9 @@ Card_Category {'Blue': 9436, 'Silver': 555, 'Gold': 116, 'Staff': 45, 'Platinum'
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="9.-%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C-%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%B2%D0%BE%D1%81%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C">9. Контроль корректности и воспроизводимость<a class="anchor-link" href="#9.-%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C-%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B8-%D0%B2%D0%BE%D1%81%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C">¶</a></h2><p>Эти проверки останавливают расчёт, если нарушен ключ, потеряны группы, изменились суммы
-или в список действующих адресатов попали ушедшие. Это проверки смысла анализа, а не только запуска.</p>
+<h2 id="9.-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%BE%D0%B2">9. Проверка расчётов<a class="anchor-link" href="#9.-%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%BE%D0%B2">¶</a></h2><p>В конце сверю ключи, количество клиентов и суммы по группам с общими итогами.
+Также проверю, что в список кампании попали только действующие клиенты,
+которые соответствуют обоим условиям отбора. Если какое-то условие нарушено, расчёт остановится.</p>
 </div>
 </div>
 </div>
