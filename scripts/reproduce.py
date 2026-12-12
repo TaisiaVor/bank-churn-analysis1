@@ -1,4 +1,4 @@
-"""Execute the notebook in a fresh kernel, then export an offline HTML report.
+"""Execute the notebook in a fresh kernel and save its outputs.
 
 Run from the project folder: python scripts/reproduce.py
 """
@@ -8,7 +8,6 @@ import sys
 
 import nbformat
 from nbclient import NotebookClient
-from nbconvert import HTMLExporter
 
 ROOT = Path(__file__).resolve().parents[1]
 (ROOT / '.cache').mkdir(exist_ok=True)
@@ -30,9 +29,4 @@ errors = [output for cell in notebook.cells if cell.cell_type == 'code'
           for output in cell.get('outputs', []) if output.output_type == 'error']
 assert not errors
 nbformat.write(notebook, notebook_path)
-exporter = HTMLExporter(template_name='lab')
-exporter.exclude_input_prompt = True
-exporter.exclude_output_prompt = True
-html, _ = exporter.from_notebook_node(notebook)
-(ROOT / 'report.html').write_text(html, encoding='utf-8')
-print('OK: fresh-kernel execution and HTML export completed.')
+print('OK: fresh-kernel execution completed; notebook outputs saved.')

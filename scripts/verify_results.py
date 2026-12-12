@@ -116,11 +116,10 @@ figures = list((ROOT / 'artifacts/figures').glob('*.png'))
 assert len(figures) == 4
 for figure in figures:
     assert figure.read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
-report = (ROOT / 'report.html').read_text(encoding='utf-8')
-assert 'data:image/png;base64,' in report
-assert 'Декларация использования ИИ' in report
+assert any(cell['cell_type'] == 'markdown' and 'Декларация использования ИИ' in ''.join(cell['source'])
+           for cell in notebook['cells'])
 
 print('PASS: independent CSV/Decimal/statistics verification.')
 print(f'Clients: {len(regular)}; churned: {len(churned)}; churned turnover: {turnover(churned)}.')
 print(f'Fixed limits: {fixed_count}; Staff matches: {len(staff)}; active candidates: {len(campaign)}.')
-print('PASS: notebook execution counters, four embedded charts and offline HTML report.')
+print('PASS: notebook execution counters, four embedded charts and AI declaration.')
